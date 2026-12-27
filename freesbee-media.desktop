@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=Media
+Name[pt_BR]=Mídia
+Comment=Play video and audio files on Freesbee
+Comment[pt_BR]=Reproduza arquivos de vídeo e áudio no Freesbee
+Exec=freesbee-media %f
+Icon=freesbee-media
+Terminal=false
+Categories=AudioVideo;Audio;Video;Player;
+MimeType=video/mp4;video/x-matroska;video/webm;video/quicktime;video/x-msvideo;video/mpeg;video/ogg;audio/mpeg;audio/flac;audio/ogg;audio/opus;audio/mp4;audio/x-wav;audio/aac;audio/webm;
+Keywords=media;player;video;audio;music;movie;mp4;mkv;flac;mp3;srt;
+StartupNotify=true
