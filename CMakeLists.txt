@@ -13,7 +13,12 @@ find_package(Qt6 6.5 REQUIRED COMPONENTS Core Gui Qml Quick)
 # GuiPrivate gives the window's wl_surface to the idle inhibitor
 # (QPlatformNativeInterface); the port rebuilds with each Qt update anyway.
 set(QT_NO_PRIVATE_MODULE_WARNING ON)
-find_package(Qt6 6.5 QUIET COMPONENTS OpenGL Multimedia WaylandClient GuiPrivate)
+# One find_package per optional module: in a single call, a module that is
+# missing (Multimedia, without qt6-multimedia) stops the search for the ones
+# after it, and WaylandClient and GuiPrivate were never found on FreeBSD.
+foreach(_media_qt_module IN ITEMS OpenGL Multimedia WaylandClient GuiPrivate)
+    find_package(Qt6 6.5 QUIET COMPONENTS ${_media_qt_module})
+endforeach()
 qt_standard_project_setup(REQUIRES 6.5)
 
 if(QT_KNOWN_POLICY_QTP0004)
