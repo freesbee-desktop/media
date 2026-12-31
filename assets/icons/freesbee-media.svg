@@ -1,9 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- A play triangle in a paper ring, a honey arc of the time played -->
   <rect width="64" height="64" rx="16" fill="#1B3552"/>
-  <!-- Clean circular dark disc -->
-  <circle cx="32" cy="32" r="21" fill="#14283D" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="2"/>
-  <!-- Yellow arc progress ring -->
-  <path d="M32 11 A21 21 0 0 1 53 32" fill="none" stroke="#F5B700" stroke-width="3.2" stroke-linecap="round"/>
-  <!-- Crisp off-white play triangle -->
-  <path d="M26.5 22.8 C26.5 21.4 28.0 20.5 29.3 21.2 L42.0 30.4 C43.1 31.2 43.1 32.8 42.0 33.6 L29.3 42.8 C28.0 43.5 26.5 42.6 26.5 41.2 Z" fill="#EEF1F4"/>
+  <circle cx="32" cy="32" r="20.5" fill="#14283D" stroke="#EEF1F4" stroke-width="3"/>
+  <path d="M32 11.5a20.5 20.5 0 0 1 19.5 14.2" fill="none" stroke="#F5B700" stroke-width="3" stroke-linecap="round"/>
+  <path d="M27 22.6a1.6 1.6 0 0 1 2.4-1.4l14.4 9.4a1.6 1.6 0 0 1 0 2.8l-14.4 9.4a1.6 1.6 0 0 1-2.4-1.4z" fill="#EEF1F4"/>
 </svg>
